@@ -21,7 +21,9 @@
 
 ## 🚀 À propos du projet
 
-Expliquez ici l'objectif de votre projet, le problème qu'il résout et ce qui vous a motivé à le créer.
+L’objectif de notre projet est de le faire connaître au plus grand nombre de personnes possible afin de développer sa visibilité et de rejoindre notre public cible. Pour y parvenir, nous utiliserons les moyens de communication à notre disposition, notamment les réseaux sociaux, le bouche-à-oreille et les différentes opportunités de promotion.
+
+Notre motivation est de faire découvrir notre projet, de créer de l’intérêt auprès de la communauté et de faire connaître ce que nous avons à offrir. Nous souhaitons commencer avec les ressources dont nous disposons afin de faire grandir notre projet progressivement et de lui donner la meilleure visibilité possible.
 
 ---
 
