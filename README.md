@@ -62,4 +62,4 @@ Font
 
 ## 📄 Licence
 
-<img width="105" height="1465" alt="image" src="https://github.com/user-attachments/assets/fd8504ef-1747-4162-954c-7c3bafc8690d" />
+
