@@ -38,9 +38,9 @@ Notre motivation est de faire découvrir notre projet, de créer de l’intérê
 ---
 
 ## ⚙️ Figma
-Design
-Couleurs
-Font
+Design 
+Couleurs : Bleu #256EFF/ Blanc #FCFCFC/ Turquoise #3DDC97
+Font : Castoro et Kanit
 
 
 ## 📦 IA
