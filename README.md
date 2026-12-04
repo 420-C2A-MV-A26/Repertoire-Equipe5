@@ -58,6 +58,9 @@ Rédige-moi des textes pour un site de nettoyage comprenant la page nos services
 
 ## 🤝 Contributeurs
 
+Darla Alyas Valmont
+Gael Espinal Carrillo
+Mohamed Arezki Hadad
 
 
 ---
