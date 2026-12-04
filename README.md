@@ -31,10 +31,9 @@ Notre motivation est de faire découvrir notre projet, de créer de l’intérê
 ## ✨ Fonctionnalités
 
 
----
 
 ## 🛠️ Technologies utilisées
-
+Github,Figma,Chatgpt,Gemini
 
 ---
 
