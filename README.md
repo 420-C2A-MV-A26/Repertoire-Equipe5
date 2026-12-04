@@ -48,7 +48,7 @@ Font : Castoro et Kanit
 Prompt fait Chat GPT pour la page d'accueil et nos services:
 Rédige-moi des textes pour un site de nettoyage comprenant une page d'accueil qui contient le slogan, la barre de navigation, l'argumentaire sur l'entreprise, les Boutons, les spécialités et une page d'agence.
 Rédige-moi des textes pour un site de nettoyage comprenant la page nos services
-
+plugging pour transformer le code HTML en des images sur figma
 ## 💡 Utilisation
 
 1. Ouvrez votre navigateur à l'adresse : 
