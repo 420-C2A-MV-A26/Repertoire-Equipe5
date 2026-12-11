@@ -41,7 +41,7 @@ Demande de soumission et contact : Permet de remplir un formulaire en ligne pour
 
 
 ## 🛠️ Technologies utilisées
-Github,Figma,Chatgpt,Gemini
+Github,Figma,Chatgpt,Gemini, Visual Code (Avec Copilot)
 
 ---
 
