@@ -22,6 +22,10 @@ bonjour
 
 ## 🚀 À propos du projet
 
+Gultax a été conçu pour faciliter l'accès à des services de nettoyage fiables et transparents, qu'il s'agisse d'entretien régulier, de gestion d'immeubles ou de lavage de vitres. Notre objectif est de proposer une expérience claire et rapide — de la découverte des offres jusqu'à la demande de soumission — tout en mettant en avant des pratiques responsables et un service de proximité.
+
+Nous avons choisi de développer ce projet de manière progressive avec les ressources à notre disposition, en misant sur une identité soignée, des informations précises et une communication de proximité afin de bâtir la confiance avec notre clientèle.
+
 L’objectif de notre projet est de le faire connaître au plus grand nombre de personnes possible afin de développer sa visibilité et de rejoindre notre public cible. Pour y parvenir, nous utiliserons les moyens de communication à notre disposition, notamment les réseaux sociaux, le bouche-à-oreille et les différentes opportunités de promotion.
 
 Notre motivation est de faire découvrir notre projet, de créer de l’intérêt auprès de la communauté et de faire connaître ce que nous avons à offrir. Nous souhaitons commencer avec les ressources dont nous disposons afin de faire grandir notre projet progressivement et de lui donner la meilleure visibilité possible.
