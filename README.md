@@ -33,7 +33,11 @@ Notre motivation est de faire découvrir notre projet, de créer de l’intérê
 ---
 
 ## ✨ Fonctionnalités
+Navigation et découverte : Permet d'accéder aux sections du site (Accueil, Nos services, Nos spécialités, Notre agence, Nos engagements et Contact) et de faire défiler les services ainsi que les spécialités.
 
+Offres, garanties et FAQ : Présente les formules, les garanties et les réponses aux questions fréquentes pour rassurer les visiteurs.
+
+Demande de soumission et contact : Permet de remplir un formulaire en ligne pour obtenir un devis ou une estimation, et de consulter les coordonnées, horaires, réseaux sociaux et mentions légales dans le pied de page.
 
 
 ## 🛠️ Technologies utilisées
