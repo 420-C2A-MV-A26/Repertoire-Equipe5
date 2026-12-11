@@ -1,6 +1,6 @@
 # Repertoire-Equipe5
 
-> Brève description de votre projet en une ou deux phrases (ex: Une application web de gestion de tâches collaborative construite avec React et Node.js).
+> Une plateforme web vitrine pour Gultax, une entreprise de nettoyage professionnel, d'entretien d'immeubles et de lavage de vitres à Laval et dans les environs, permettant de découvrir les services, les forfaits et de demander une soumission en ligne. Elle vise à simplifier la prise de contact et à mettre en valeur la fiabilité, la proximité et les engagements qualité de l'équipe auprès des clients résidentiels, commerciaux et institutionnels.
 
 ![Aperçu du projet](./images/screenshot.png)
 
